@@ -1,0 +1,16 @@
+weights: "./best.pt"  # Path to the model weights file
+source: "0"  # Could be '0' for webcam input
+imgsz: [640, 640]  # Image size (width, height) for inference
+conf_thres: 0.25   # Confidence threshold for predictions
+iou_thres: 0.45   # IoU threshold for Non-Maximum Suppression (NMS)
+device: ""  # Leave empty for default device, or specify '0', '0,1,2,3' for GPUs, or 'cpu'
+view_img: false   # Display inference results in a window
+save_txt: true    # Save results to a *.txt file
+save_conf: false  # Include confidence scores in the saved label files
+save_crop: true   # Save cropped images of detected objects
+classes: null     # Specify class indices for filtering, e.g., [0, 1]
+project: "runs/detect"   # Directory to save results
+name: "exp"         # Name for the results sub-directory
+line_thickness: 3   # Thickness (in pixels) for bounding box lines
+vid_stride: 1       # Frame stride for video processing
+
