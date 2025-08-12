@@ -34,49 +34,49 @@
 ## 参数介绍
 使用自己的模型和数据集进行推理，需根据自己的需求以及数据集的特性，修改detect.py以下关键参数：
 
-# 模型权重：
+### 模型权重：
 通过 weights 参数指定自定义模型的路径。
 默认：weights path/to/your/model.pt
 
-# 数据源：
+### 数据源：
 通过 source 参数选择输入源，这可以是文件、目录、URL 或摄像头。
 默认：使用摄像头：source 0
 
-# 推理图片尺寸：
+### 推理图片尺寸：
 使用 imgsz 参数来设置推理时的输入图像尺寸。
 默认：imgsz 640
 
-# 置信度和 IoU 阈值：
+### 置信度和 IoU 阈值：
 调整 conf-thres 和 iou-thres 以控制置信度和非极大值抑制的阈值。
 默认：将置信度阈值设为 0.3：conf-thres 0.3
 
-# 设备选择：
+### 设备选择：
 通过 device 指定使用 GPU 或 CPU。
 默认：使用特定 GPU：device 0
 
-# save_txt: true
+### save_txt: true
 描述: 控制是否将检测结果保存到文本文件中。启用此选项后，检测到的每个对象的信息（如类别、位置）将被以文本格式保存。
 
-# save_crop: true
+### save_crop: true
 描述: 控制是否在检测后将每个识别出的对象区域裁剪并单独保存为图像文件。
 
-# save_conf: false
+### save_conf: false
 描述: 控制是否在保存的标签文件中包含置信度分数。如果为 false，则不保存置信度值。
 
-# view_img: false
+### view_img: false
 描述: 决定是否在窗口中显示推理结果图片。如果设置为 true，则会打开一个窗口显示检测结果；false 则不显示。
 
-# classes: null
+### classes: null
 描述: 这是一个过滤选项。允许你指定感兴趣的类索引（如 [0, 1]）来过滤输出结果。如果为 null，表示不进行过滤。
 
-# project: "runs/detect"
+### project: "runs/detect"
 描述: 结果保存的主目录位置。所有检测结果将被保存在这里。
 
-# name: "exp"
+### name: "exp"
 描述: 结果保存的子目录名称。在主目录 project 下创建一个子目录用于保存每次检测的结果。
 
-# line_thickness: 3
+### line_thickness: 3
 描述: 画矩形框的线条厚度，以像素为单位。影响输出图像中检测框的显著程度。
 
-# vid_stride: 1
+### vid_stride: 1
 描述: 处理视频时的帧步进。值为 1 意味着处理每一帧。如果想加速处理，可以设置为更大的值如 2 或 3。
